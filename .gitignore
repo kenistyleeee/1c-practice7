@@ -1,0 +1,9 @@
+*.bin
+*.zip
+*.rar
+*.png
+*.jpg
+*.bmp
+*.ico
+*.gif
+/Ext/
